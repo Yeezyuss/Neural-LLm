@@ -1,6 +1,9 @@
 # Neural-LLm
 An LLm Orchestration Mind that rembers Other LLm Models Conversation &amp; Contextual Conversation
 
+<img width="736" height="920" alt="16550ba9-4a74-4fe8-ad4f-6b249fb23cf4" src="https://github.com/user-attachments/assets/23d3030b-7ddd-4d7b-9e7e-c5a522f5d5f1" />
+
+
 <div align="center">
 
 # 🧠⚡ Neural LLM ⚡🧠
@@ -62,6 +65,11 @@ flowchart LR
 4. 💬 **Respond** — the chosen model gets the full relevant history
 
 ---
+#SnapShots
+<img width="736" height="1040" alt="Taming Complexity" src="https://github.com/user-attachments/assets/dd690866-1348-47fc-8001-c6dfea57bd5a" />
+
+<img width="736" height="1045" alt="772c020d-767c-4198-bde6-7d6403fb1250" src="https://github.com/user-attachments/assets/0abf377f-77a0-4101-ba82-0977534de889" />
+
 
 ## 🚀 Getting Started
 

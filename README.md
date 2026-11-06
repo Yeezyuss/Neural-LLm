@@ -65,7 +65,7 @@ flowchart LR
 4. 💬 **Respond** — the chosen model gets the full relevant history
 
 ---
-#SnapShots
+
 <img width="736" height="1040" alt="Taming Complexity" src="https://github.com/user-attachments/assets/dd690866-1348-47fc-8001-c6dfea57bd5a" />
 
 <img width="736" height="1045" alt="772c020d-767c-4198-bde6-7d6403fb1250" src="https://github.com/user-attachments/assets/0abf377f-77a0-4101-ba82-0977534de889" />
@@ -157,6 +157,17 @@ Current release: **v0.2.5** · [Release notes](docs/version/0.2.5.md) · [Licens
 - Rust toolchain (to build the MCP and watcher binaries)
 - `curl` and `jq` for the `mem` CLI
 - Node.js and pnpm only for non-Docker web development
+
+- # SnapShots
+
+<img width="3158" height="2467" alt="mathematics-13-01147-g006" src="https://github.com/user-attachments/assets/18357932-2d4c-482f-93ed-a524a620ebff" />
+
+
+<img width="640" height="623" alt="llmconcepts-640x623" src="https://github.com/user-attachments/assets/3919ff1c-7c33-4e1e-81b5-976e457b0cdf" />
+
+
+
+
 
 ### 1. Create local secrets
 

@@ -71,6 +71,11 @@ flowchart LR
 <img width="736" height="1045" alt="772c020d-767c-4198-bde6-7d6403fb1250" src="https://github.com/user-attachments/assets/0abf377f-77a0-4101-ba82-0977534de889" />
 
 
+
+<img width="735" height="386" alt="WhatsApp Image 2026-11-26 at 3 41 09 PM" src="https://github.com/user-attachments/assets/51fdca51-fa45-450e-97bc-d1cdb1e74907" />
+
+
+
 ## 🚀 Getting Started
 
 ```bash
